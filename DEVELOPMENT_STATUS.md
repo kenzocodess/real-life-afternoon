@@ -24,7 +24,7 @@ The five reported views showed noisy dark edges, a sideways bend at the wrist, r
 
 ## Local preview
 
-The current version is available through `npm run dev` or `npm run preview` after a build. The [gallery](tests/screenshots/index.html) and [performance report](PERFORMANCE_REPORT.md) document the inspected build. The [README](README.md) covers installation, controls, verification commands and deployment. The approved experience is live on [Vercel](https://real-life-afternoon.vercel.app/). The private source repository excludes local sign-ins, screenshots, caches and archives.
+The current version is available through `npm run dev` or `npm run preview` after a build. The [gallery](tests/screenshots/index.html) and [performance report](PERFORMANCE_REPORT.md) document the inspected build. The [README](README.md) covers installation, controls, verification commands and deployment. The approved experience is live on [Vercel](https://real-life-afternoon.vercel.app/). The public source repository excludes local sign-ins, screenshots, caches and archives.
 
 ## Remaining visual differences
 
