@@ -1,0 +1,12 @@
+.local/
+node_modules/
+tests/
+dist/
+.git/
+*.md
+release/
+.codex/
+.agents/
+.env*
+*.pem
+*.key

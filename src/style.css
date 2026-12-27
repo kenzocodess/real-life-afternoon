@@ -1,0 +1,266 @@
+:root {
+  color-scheme: dark;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  color: #fffaf0;
+  background: #161510;
+  font-synthesis: none;
+}
+* {
+  box-sizing: border-box;
+}
+[hidden] {
+  display: none !important;
+}
+body {
+  margin: 0;
+  overflow: hidden;
+}
+canvas {
+  display: block;
+  width: 100vw;
+  height: 100dvh;
+  touch-action: none;
+}
+main,
+#loading,
+#eyelid {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+}
+main {
+  background: linear-gradient(90deg, rgba(14, 12, 8, 0.74), rgba(14, 12, 8, 0.43) 30%, transparent 70%);
+  padding: 6vh 8vw;
+}
+h1,
+h2,
+#loading span {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-weight: 400;
+  margin: 0;
+}
+h1 {
+  font-size: clamp(39px, 5.1vw, 84px);
+  letter-spacing: 0.14em;
+  text-shadow: 0 2px 19px #15100930;
+}
+#subtitle {
+  font:
+    italic clamp(19px, 1.6vw, 26px) Georgia,
+    serif;
+  margin: 9px 0 0 0.1em;
+  opacity: 0.91;
+}
+nav {
+  margin-top: clamp(34px, 6vh, 65px);
+  display: flex;
+  align-items: start;
+  flex-direction: column;
+  gap: 10px;
+}
+button {
+  font:
+    500 15px 'Segoe UI',
+    Arial,
+    sans-serif;
+  color: inherit;
+  background: none;
+  cursor: pointer;
+  letter-spacing: 0.013em;
+  border: 0;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  min-height: 44px;
+  transition:
+    transform 0.2s,
+    color 0.2s,
+    background 0.2s;
+}
+nav button {
+  padding: 0 19px;
+  min-width: 216px;
+  border-radius: 5px;
+}
+nav button:hover {
+  transform: translateX(4px);
+  background: #fff2;
+}
+nav button:not([hidden]):first-child,
+#resume[hidden] + #start,
+#back {
+  background: #fdf8ec;
+  color: #211f18;
+  min-height: 49px;
+}
+button:focus-visible,
+select:focus-visible,
+input:focus-visible {
+  outline: 2px solid #ffd997;
+  outline-offset: 3px;
+}
+svg {
+  width: 20px;
+  height: 20px;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 1.5;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+#keys,
+#backend {
+  font-size: 13px;
+  color: #f2ecdfca;
+  line-height: 1.85;
+  margin-top: 22px;
+}
+main:has(#options:not([hidden])) {
+  background: linear-gradient(90deg, #100f0df7, rgba(16, 14, 12, 0.87) 34%, #100e0c10 85%);
+}
+#options {
+  width: min(385px, 100%);
+  max-height: 94dvh;
+  overflow: auto;
+  padding: 6px;
+  scrollbar-width: thin;
+}
+h2 {
+  font-size: 38px;
+  margin-bottom: 16px;
+}
+label {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 38px;
+  font-size: 14px;
+}
+input {
+  accent-color: #f2e2be;
+  cursor: pointer;
+}
+input[type='range'] {
+  width: 117px;
+}
+input[type='checkbox'] {
+  height: 17px;
+  width: 17px;
+}
+label span {
+  margin-right: auto;
+}
+label output {
+  font: 12px monospace;
+  color: #eadcc0;
+  text-align: right;
+  min-width: 32px;
+}
+select {
+  padding: 5px 12px;
+  color: inherit;
+  background: #312f28;
+  border-radius: 5px;
+}
+#back {
+  padding: 0 20px;
+  border-radius: 5px;
+}
+#backend {
+  margin: 6px 0 18px;
+}
+#loading {
+  flex-direction: column;
+  justify-content: center;
+  background: #211e19;
+  gap: 22px;
+}
+#loading span {
+  letter-spacing: 0.24em;
+  font-size: 24px;
+}
+#loading small {
+  opacity: 0.73;
+  max-width: 80%;
+  text-align: center;
+}
+progress {
+  width: 200px;
+  height: 3px;
+  accent-color: #fff1d2;
+}
+#eyelid {
+  background: #080403;
+  pointer-events: none;
+}
+#reticle,
+#prompt,
+#stats {
+  position: fixed;
+  pointer-events: none;
+}
+#reticle {
+  inset: 50%;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: white;
+  box-shadow: 0 0 2px black;
+}
+#prompt {
+  left: 50%;
+  top: 55%;
+  transform: translateX(-50%);
+  padding: 9px 14px;
+  font-size: 14px;
+  background: #18150fc7;
+  border-radius: 5px;
+}
+kbd {
+  margin-right: 8px;
+  border: 1px solid #fff8;
+  padding: 1px 5px;
+  border-radius: 3px;
+}
+#stats {
+  top: 7px;
+  right: 15px;
+  line-height: 1.6;
+  background: #100e0bc4;
+  padding: 10px 15px;
+  font-size: 12px;
+}
+@media (max-width: 700px) {
+  main {
+    background: linear-gradient(90deg, #100d09ce, transparent 130%);
+    padding: 4vh 7vw;
+  }
+  main:has(#options:not([hidden])) {
+    background: #100e0ce3;
+  }
+  #options {
+    max-height: 92dvh;
+  }
+  label {
+    gap: 6px;
+  }
+}
+@media (max-height: 550px) {
+  nav {
+    margin-top: 15px;
+    gap: 2px;
+  }
+  #keys {
+    display: none;
+  }
+  #menu {
+    max-height: 94dvh;
+    overflow-y: auto;
+  }
+  h1 {
+    font-size: 37px;
+  }
+}

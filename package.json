@@ -1,0 +1,32 @@
+{
+  "name": "reallife",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "model": "node scripts/generate-model.js",
+    "predev": "npm run assets",
+    "dev": "vite",
+    "prebuild": "npm run assets",
+    "build": "vite build",
+    "preview": "vite preview",
+    "assets": "node scripts/assets.js",
+    "test": "node tests/navigation.mjs",
+    "test:closeups": "node --experimental-websocket tests/browser.mjs closeups",
+    "test:browser": "node --experimental-websocket tests/browser.mjs interaction",
+    "test:playback": "node --experimental-websocket tests/browser.mjs playback",
+    "test:gallery": "node --experimental-websocket tests/browser.mjs gallery",
+    "test:fallback": "node --experimental-websocket tests/browser.mjs fallback"
+  },
+  "description": "Real Life - a summer afternoon in first person",
+  "dependencies": {
+    "sculta-3d": "0.5.1",
+    "three": "0.188.0"
+  },
+  "devDependencies": {
+    "@gltf-transform/core": "4.5.1",
+    "@gltf-transform/extensions": "4.5.1",
+    "meshoptimizer": "1.3.0",
+    "vite": "8.4.6"
+  }
+}

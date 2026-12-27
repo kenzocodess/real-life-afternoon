@@ -1,0 +1,306 @@
+{
+  "acCase": {
+    "size": [
+      0.8,
+      0.83,
+      0.8
+    ],
+    "triangles": 108
+  },
+  "baseboard": {
+    "size": [
+      1,
+      0.105,
+      0.023
+    ],
+    "triangles": 20
+  },
+  "bracket": {
+    "size": [
+      0.028,
+      0.16,
+      0.14
+    ],
+    "triangles": 44
+  },
+  "counter": {
+    "size": [
+      1,
+      0.048,
+      0.65
+    ],
+    "triangles": 156
+  },
+  "crown": {
+    "size": [
+      1,
+      0.065,
+      0.067
+    ],
+    "triangles": 24
+  },
+  "cupboard": {
+    "size": [
+      0.55,
+      0.78,
+      0.55
+    ],
+    "triangles": 44
+  },
+  "doorPanel": {
+    "size": [
+      0.89,
+      2.05,
+      0.045
+    ],
+    "triangles": 156
+  },
+  "doorStop": {
+    "size": [
+      0.032,
+      2.15,
+      0.038
+    ],
+    "triangles": 156
+  },
+  "drain": {
+    "size": [
+      0.096,
+      2.7,
+      0.096
+    ],
+    "triangles": 256
+  },
+  "drawer": {
+    "size": [
+      0.54,
+      0.16,
+      0.026
+    ],
+    "triangles": 156
+  },
+  "fascia": {
+    "size": [
+      1,
+      0.183,
+      0.06
+    ],
+    "triangles": 156
+  },
+  "fenceBoard": {
+    "size": [
+      0.149,
+      1.8,
+      0.026
+    ],
+    "triangles": 156
+  },
+  "frame": {
+    "size": [
+      0.62,
+      0.48,
+      0.034
+    ],
+    "triangles": 448
+  },
+  "glassFrame": {
+    "size": [
+      0.97,
+      2.12,
+      0.056
+    ],
+    "triangles": 448
+  },
+  "glazingBead": {
+    "size": [
+      0.755,
+      1.913,
+      0.012
+    ],
+    "triangles": 448
+  },
+  "hinge": {
+    "size": [
+      0.038,
+      0.1,
+      0.018
+    ],
+    "triangles": 112
+  },
+  "insideWall": {
+    "size": [
+      1,
+      1,
+      0.115
+    ],
+    "triangles": 12
+  },
+  "leg": {
+    "size": [
+      0.054,
+      0.404,
+      0.054
+    ],
+    "triangles": 156
+  },
+  "lever": {
+    "size": [
+      0.12962,
+      0.02401,
+      0.0785
+    ],
+    "triangles": 236
+  },
+  "lock": {
+    "size": [
+      0.068,
+      0.068,
+      0.018
+    ],
+    "triangles": 188
+  },
+  "louvres": {
+    "size": [
+      0.67,
+      0.652,
+      0.015
+    ],
+    "triangles": 360
+  },
+  "mug": {
+    "size": [
+      0.086,
+      0.1,
+      0.086
+    ],
+    "triangles": 380
+  },
+  "outerWall": {
+    "size": [
+      1,
+      1,
+      0.115
+    ],
+    "triangles": 12
+  },
+  "outlet": {
+    "size": [
+      0.038,
+      0.082,
+      0.008
+    ],
+    "triangles": 248
+  },
+  "panel": {
+    "size": [
+      0.535,
+      0.72,
+      0.027
+    ],
+    "triangles": 172
+  },
+  "panelMould": {
+    "size": [
+      0.67,
+      0.76,
+      0.018
+    ],
+    "triangles": 448
+  },
+  "pull": {
+    "size": [
+      0.13,
+      0.01,
+      0.038
+    ],
+    "triangles": 140
+  },
+  "rose": {
+    "size": [
+      0.07199,
+      0.07199,
+      0.012
+    ],
+    "triangles": 5440
+  },
+  "sash": {
+    "size": [
+      1.16,
+      1.455,
+      0.07
+    ],
+    "triangles": 448
+  },
+  "shelf": {
+    "size": [
+      0.8,
+      0.028,
+      0.3
+    ],
+    "triangles": 156
+  },
+  "sill": {
+    "size": [
+      2.51,
+      0.048,
+      0.26
+    ],
+    "triangles": 156
+  },
+  "sink": {
+    "size": [
+      0.751,
+      0.19,
+      0.48
+    ],
+    "triangles": 252
+  },
+  "sinktop": {
+    "size": [
+      1,
+      0.048,
+      0.65
+    ],
+    "triangles": 272
+  },
+  "strainer": {
+    "size": [
+      0.114,
+      0.006,
+      0.114
+    ],
+    "triangles": 5440
+  },
+  "switchPlate": {
+    "size": [
+      0.08,
+      0.125,
+      0.009
+    ],
+    "triangles": 156
+  },
+  "tabletop": {
+    "size": [
+      0.65,
+      0.046,
+      1.3
+    ],
+    "triangles": 236
+  },
+  "tap": {
+    "size": [
+      0.026,
+      0.31108,
+      0.19
+    ],
+    "triangles": 404
+  },
+  "tapBase": {
+    "size": [
+      0.272,
+      0.015,
+      0.058
+    ],
+    "triangles": 436
+  }
+}
